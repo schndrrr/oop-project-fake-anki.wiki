@@ -1,6 +1,6 @@
-##Welcome to the oop-project-fake-anki wiki!
+## Welcome to the oop-project-fake-anki wiki!
 
-#Welche Buttons brauchen wir?
+# Welche Buttons brauchen wir?
 
 Button1: Auf nächste Seite wechseln
 
