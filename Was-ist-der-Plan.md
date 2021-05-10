@@ -3,6 +3,9 @@
 #Welche Buttons brauchen wir?
 
 Button1: Auf nächste Seite wechseln
+
 Button2: Zeit kurz
+
 Button3: Zeit medium
+
 Button4: Zeit lang
